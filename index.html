@@ -1,0 +1,827 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="shrub">
+<head>
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>dérive linux ports - dérive linux ports</title>
+	
+	<link rel="canonical" href="https://ports.derivelinux.nein.ar/index.html"/>
+	
+	
+	<link rel="icon" type="image/svg+xml" href="assets/favicon.png"/>
+	
+	<link rel="stylesheet" href="assets/theme-switch.css"/>
+	<link rel="stylesheet" data-theme-css="shrub" media="all" href="assets/shrub/vars.css"/>
+	<link rel="stylesheet" data-theme-css="shrub" media="all" href="assets/shrub/site.css"/>
+	<link rel="stylesheet" data-theme-css="xplshn" media="not all" href="assets/xplshn/vars.css"/>
+	<link rel="stylesheet" data-theme-css="xplshn" media="not all" href="assets/xplshn/site.css"/>
+	<script>
+	
+	(function () {
+		try {
+			var t = localStorage.getItem("ports-theme");
+			if (t !== "shrub" && t !== "xplshn") { return; }
+			document.documentElement.dataset.theme = t;
+			var links = document.querySelectorAll("link[data-theme-css]");
+			for (var i = 0; i < links.length; i++) {
+				links[i].media = links[i].getAttribute("data-theme-css") === t ? "all" : "not all";
+			}
+		} catch (e) {}
+	})();
+	</script>
+	
+	<script src="assets/theme-switch.js"></script>
+	<script src="assets/app.js"></script>
+	
+	<script src="assets/search.js"></script>
+	
+	<script src="assets/commits.js"></script>
+	
+	<script src="assets/fortunes.js"></script>
+	
+</head>
+<body data-source-code-url="https://codeberg.org/derivelinux/ports" data-base-url="">
+	<header>
+		<div class="top-bar">
+			<a href="https://wayland.fyi">wl.fyi</a>
+			<span>|</span>
+			<a href="https://9larp.net">9larp</a>
+			<span>|</span>
+			<a href="https://derivelinux.org">main</a>
+			<span>|</span>
+			<a href="https://pkg.derivelinux.org">pkg</a>
+		</div>
+		<a href="index.html" class="site-mark" aria-label="dérive linux ports">
+			<img src="assets/header.jpg" alt="dérive linux ports" class="site-mark-image"/>
+		</a>
+	</header>
+
+	<nav>
+		
+		<a href="index.html">Home</a>
+		
+		<a href="categories">Categories</a>
+		
+		<a href="commits">Recent Commits</a>
+		
+		<a href="search">Search</a>
+		
+		<a href="stats">Statistics</a>
+		
+	</nav>
+
+	<div class="search-section">
+		<form class="search-box" action="search/index.html" method="GET">
+	<input type="text" name="q" placeholder="search ports..."/>
+	<select name="cat">
+		<option value="">all categories</option>
+		
+		
+		<option value="core">core</option>
+		
+		<option value="daemon">daemon</option>
+		
+		<option value="devel">devel</option>
+		
+		<option value="doc">doc</option>
+		
+		<option value="editors">editors</option>
+		
+		<option value="fonts">fonts</option>
+		
+		<option value="games">games</option>
+		
+		<option value="lang">lang</option>
+		
+		<option value="lib">lib</option>
+		
+		<option value="net">net</option>
+		
+		<option value="old">old</option>
+		
+		<option value="shells">shells</option>
+		
+		<option value="userspace">userspace</option>
+		
+		<option value="utils">utils</option>
+		
+		<option value="wl">wl</option>
+		
+		
+	</select>
+	<input type="submit" value="search"/>
+</form>
+
+	</div>
+
+	
+	<div class="stats">
+		<span><strong>210</strong> total ports</span>
+		<span><strong>0</strong> updated this week</span>
+		<span><strong>15</strong> categories</span>
+		<span><strong>53</strong> building failed</span>
+		<span>last update: 2026-12-12 06:03 UTC</span>
+	</div>
+	
+
+	<main class="main-content">
+		
+
+<div class="quick-links" data-theme-only="xplshn">
+	<h3>Quick Links</h3>
+	<a href="search/index.html?q=is:new">New Ports (last 30 days)</a>
+	<a href="search/index.html?q=is:updated">Recently Updated</a>
+	<a href="search/index.html?q=is:broken">Build Failures</a>
+	<a href="search/index.html?q=is:unmaintained">Unmaintained</a>
+	<a href="feed.xml">RSS Feed</a>
+</div>
+
+<div class="section-header">recent port updates</div>
+
+<table class="recent-updates">
+	<thead>
+		<tr>
+			<th>port</th>
+			<th>version</th>
+			<th>category</th>
+			<th>description</th>
+			<th>updated</th>
+		</tr>
+	</thead>
+	<tbody>
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/wl/wl-clipboard/index.html" class="port-name">wl-clipboard</a>
+				</div>
+			</td>
+			<td class="version">git</td>
+			<td><a href="categories/wl/index.html" class="category-link">/wl</a></td>
+			<td>Command-line copy/paste utilities for Wayland</td>
+			
+				
+			<td>8d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/xvidcore/index.html" class="port-name">xvidcore</a>
+				</div>
+			</td>
+			<td class="version">1.3.7</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td>MPEG-4 video codec</td>
+			
+				
+			<td>8d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/libdav1d/index.html" class="port-name">libdav1d</a>
+				</div>
+			</td>
+			<td class="version">git</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td>dav1d is an AV1 cross-platform Decoder, open-source, and focused on speed and correctness</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/libfuse/index.html" class="port-name">libfuse</a>
+				</div>
+			</td>
+			<td class="version">3.17.4</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td>reference implementation of the Linux FUSE</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/devel/nasm/index.html" class="port-name">nasm</a>
+				</div>
+			</td>
+			<td class="version">3.01</td>
+			<td><a href="categories/devel/index.html" class="category-link">/devel</a></td>
+			<td>a cross-platform x86 assembler with an Intel-like syntax</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/net/netsurf/index.html" class="port-name">netsurf</a>
+				</div>
+			</td>
+			<td class="version"></td>
+			<td><a href="categories/net/index.html" class="category-link">/net</a></td>
+			<td>oasis linux tiny netsurf</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/wl/wayland/index.html" class="port-name">wayland</a>
+				</div>
+			</td>
+			<td class="version">1.26.0</td>
+			<td><a href="categories/wl/index.html" class="category-link">/wl</a></td>
+			<td>a modern, secure display server protocol</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/devel/cmake/index.html" class="port-name">cmake</a>
+				</div>
+			</td>
+			<td class="version">4.1.2</td>
+			<td><a href="categories/devel/index.html" class="category-link">/devel</a></td>
+			<td>a shitty, slow, software development tool for building applications via compiler-independent instructions</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/fontconfig/index.html" class="port-name">fontconfig</a>
+				</div>
+			</td>
+			<td class="version">2.15.0</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td></td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/netbsd-curses/index.html" class="port-name">netbsd-curses</a>
+				</div>
+			</td>
+			<td class="version">git</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td>portable libcurses from netbsd</td>
+			
+				
+			<td>10d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/lib/brotli/index.html" class="port-name">brotli</a>
+				</div>
+			</td>
+			<td class="version">git</td>
+			<td><a href="categories/lib/index.html" class="category-link">/lib</a></td>
+			<td>Brotli compression format</td>
+			
+				
+			<td>11d ago</td>
+				
+			
+		</tr>
+		
+		
+		
+		
+		<tr>
+			<td>
+				<div class="flex-center">
+					
+	<span class="status-dot none" title="No CI data"></span>
+
+
+					<a href="ports/shells/rc/index.html" class="port-name">rc</a>
+				</div>
+			</td>
+			<td class="version">git</td>
+			<td><a href="categories/shells/index.html" class="category-link">/shells</a></td>
+			<td>byron&#39;s port of the rc shell</td>
+			
+				
+			<td>2026-09-02</td>
+				
+			
+		</tr>
+		
+		
+	</tbody>
+</table>
+
+<div class="section-header">categories</div>
+<div class="category-grid">
+	
+	<div class="category-box">
+		<a href="categories/core/index.html">core</a><br/>
+		<span class="count">19 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/daemon/index.html">daemon</a><br/>
+		<span class="count">4 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/devel/index.html">devel</a><br/>
+		<span class="count">21 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/doc/index.html">doc</a><br/>
+		<span class="count">4 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/editors/index.html">editors</a><br/>
+		<span class="count">4 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/fonts/index.html">fonts</a><br/>
+		<span class="count">11 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/games/index.html">games</a><br/>
+		<span class="count">2 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/lang/index.html">lang</a><br/>
+		<span class="count">12 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/lib/index.html">lib</a><br/>
+		<span class="count">54 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/net/index.html">net</a><br/>
+		<span class="count">14 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/old/index.html">old</a><br/>
+		<span class="count">8 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/shells/index.html">shells</a><br/>
+		<span class="count">3 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/userspace/index.html">userspace</a><br/>
+		<span class="count">5 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/utils/index.html">utils</a><br/>
+		<span class="count">33 ports</span>
+	</div>
+	
+	<div class="category-box">
+		<a href="categories/wl/index.html">wl</a><br/>
+		<span class="count">16 ports</span>
+	</div>
+	
+</div>
+
+<div class="section-header">recent commits</div>
+<div class="commit-log">
+	
+	
+	
+
+<div class="commit-entry">
+	<div class="commit-header">
+		<span class="commit-hash">4b60328</span>
+		<span class="commit-time">2026-12-03 11:36</span>
+		<span class="commit-author">shrub</span>
+	</div>
+	
+	
+	<div class="commit-title">
+		<a href="https://codeberg.org/derivelinux/ports/commit/4b603281404af212798827ccd475b2f77ff7be27">Merge pull request &#39;even more static fixes&#39; (#159) from chld/ports-patches:main into main</a>
+	</div>
+	
+	<div class="commit-msg">
+Reviewed-on: https://codeberg.org/derivelinux/ports/pulls/159</div>
+	
+	
+</div>
+
+	
+	
+	
+	
+
+<div class="commit-entry">
+	<div class="commit-header">
+		<span class="commit-hash">d67372c</span>
+		<span class="commit-time">2026-12-02 02:13</span>
+		<span class="commit-author">shrub</span>
+	</div>
+	
+	
+	<div class="commit-title">
+		<a href="https://codeberg.org/derivelinux/ports/commit/d67372c161fddd395297c7333a5776727f2272c3">Merge pull request &#39;more static fixes, suid fusermount&#39; (#158) from chld/ports-patches:main into main</a>
+	</div>
+	
+	<div class="commit-msg">
+Reviewed-on: https://codeberg.org/derivelinux/ports/pulls/158</div>
+	
+	
+</div>
+
+	
+	
+	
+	
+
+<div class="commit-entry">
+	<div class="commit-header">
+		<span class="commit-hash">5ac6470</span>
+		<span class="commit-time">2026-12-02 00:22</span>
+		<span class="commit-author">shrub</span>
+	</div>
+	
+	
+	<div class="commit-title">
+		<a href="https://codeberg.org/derivelinux/ports/commit/5ac6470a37d81e09e6e71e8ae61703c2fbd33b76">Merge pull request &#39;fontconfig, netbsd-curses: static test binaries&#39; (#157) from chld/ports-patches:main into main</a>
+	</div>
+	
+	<div class="commit-msg">
+Reviewed-on: https://codeberg.org/derivelinux/ports/pulls/157</div>
+	
+	
+</div>
+
+	
+	
+	
+	
+
+<div class="commit-entry">
+	<div class="commit-header">
+		<span class="commit-hash">a2f68f5</span>
+		<span class="commit-time">2026-11-30 15:04</span>
+		<span class="commit-author">shrub</span>
+	</div>
+	
+	
+	<div class="commit-title">
+		<a href="https://codeberg.org/derivelinux/ports/commit/a2f68f5e1e656b688dd10528d0178e0c4da651e9">brotli ver pin</a>
+	</div>
+	
+	
+</div>
+
+	
+	
+	
+	
+
+<div class="commit-entry">
+	<div class="commit-header">
+		<span class="commit-hash">6039653</span>
+		<span class="commit-time">2026-09-02 18:11</span>
+		<span class="commit-author">shrub</span>
+	</div>
+	
+	
+	<div class="commit-title">
+		<a href="https://codeberg.org/derivelinux/ports/commit/6039653d337a28482c7b5713139850966eb860fe">netsurf font dep</a>
+	</div>
+	
+	
+</div>
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</div>
+
+	</main>
+
+	<footer>
+		
+		
+		dérive linux ports - Source: <a href="https://codeberg.org/derivelinux/ports">codeberg.org/derivelinux/ports</a><br/>
+		derive is public domain software. all software listed is under it's respective license.
+		<div id="theme-switcher" class="theme-switcher" hidden aria-live="polite"></div>
+	</footer>
+</body>
+</html>
