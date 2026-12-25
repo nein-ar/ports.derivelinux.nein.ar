@@ -4,3 +4,4 @@ ports/
 content/
 data/
 dejot.git/
+ci_status.json

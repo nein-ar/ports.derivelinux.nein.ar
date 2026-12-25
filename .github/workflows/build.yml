@@ -139,16 +139,10 @@ jobs:
         run: |
           set -eu
 
-          export GOBIN="$HOME/go/bin"
-          export PATH="$GOBIN:$PATH"
-
           wget -O ci_status.json https://pkg.derivelinux.org/ci_status.json \
             || echo "warn: ci_status fetch failed"
 
-          cd portsMaster
-
-          go build -o ./portsMaster .
-          ./portsMaster --config ../config.toml
+          go run . --config config.toml
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
