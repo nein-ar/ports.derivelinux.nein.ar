@@ -19,6 +19,7 @@ func Distro() *core.Distro {
 		Reader:   spc{},
 		Builds:   builds,
 		Packages: packages,
+		Icons:    map[string]string{"ndmake.sh": "hammer", "info": "info", "deps": "list"},
 		// the site has always listed merged branches last
 		History:  history.MainLineFirst,
 		Defaults: func(c *config.Config) { c.Theme, c.Feed = shrubSkin, true },

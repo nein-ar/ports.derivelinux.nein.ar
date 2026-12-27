@@ -240,8 +240,7 @@ footer {
 .stat-row .text-meta,
 td > .text-meta,
 .stat-value-container > .text-meta,
-.dep-item > .picon,
-.dep-item > .picon-compose { margin-right: 5px; }
+.dep-item > .picon { margin-right: 5px; }
 .status-orange { color: var(--accent); font-weight: 600; }
 .text-bold { font-weight: 600; }
 .text-tiny { font-size: 0.76rem; }
@@ -604,11 +603,3 @@ footer {
   }
 }
 
-@font-face {
-  src: url(https://unpkg.com/picon);
-  font-family: picon;
-}
-
-.picon {
-  font-family: picon !important;
-}

@@ -79,8 +79,7 @@ header p {
 .stat-row .text-meta,
 td > .text-meta,
 .stat-value-container > .text-meta,
-.dep-item > .picon,
-.dep-item > .picon-compose { margin-right: 5px; }
+.dep-item > .picon { margin-right: 5px; }
 .status-orange { color: orange; font-weight: bold; }
 
 .text-meta { color: var(--text-muted); font-size: 12px; }
@@ -834,11 +833,6 @@ a.stat-box:hover {
 }
 
 /* --- picon font --- */
-@font-face {
-  src: url(https://unpkg.com/picon);
-  font-family: picon;
-}
-
 /* explicit ligature settings */
 .picon { 
     font-family: picon !important;
@@ -924,49 +918,6 @@ a.stat-box:hover {
     image-rendering: pixelated;
 }
 
-/* --- picon composition --- */
-s.picon-compose {
-    position: relative;
-    display: inline-block;
-    width: 1.2em;
-    height: 1.2em;
-    vertical-align: middle;
-    text-decoration: none;
-    line-height: 1.2;
-}
-
-/* explicit ligature settings */
-s.picon-compose .picon-parent {
-    font-family: picon !important;
-    font-variant-ligatures: discretionary-ligatures !important;
-    -webkit-font-variant-ligatures: discretionary-ligatures !important;
-    font-feature-settings: "liga" 1, "dlig" 1 !important;
-    display: block;
-    font-size: 1.2em;
-}
-
-/* overlay child icons */
-s.picon-compose .picon-child {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    font-size: 0.55em;
-    font-family: picon !important;
-    color: var(--status-orange);
-    text-shadow: 
-        -1px -1px 0 var(--bg),
-         1px -1px 0 var(--bg),
-        -1px  1px 0 var(--bg),
-         1px  1px 0 var(--bg),
-         0px -1px 0 var(--bg),
-         0px  1px 0 var(--bg),
-        -1px  0px 0 var(--bg),
-         1px  0px 0 var(--bg);
-    line-height: 1;
-    font-weight: bold;
-}
-
-/* masthead markup in xplshn's palette */
 .top-bar {
   display: flex;
   flex-wrap: wrap;
